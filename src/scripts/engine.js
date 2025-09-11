@@ -14,7 +14,7 @@ const state = {
         gameVelocity: 1000,
         hitPosition: 0,
         result: 0,
-        currentTime: 60,
+        currentTime: 10,
     },
 
     actions: {
@@ -23,11 +23,13 @@ const state = {
     },
 };
 
+
 function playSound(audioName) {
     let audio = new Audio(`../src/audios/${audioName}.m4a`);
     audio.volume = 0.2;
     audio.play();
 }
+// ...existing code...
 
 function countDown() {
     state.values.currentTime--;
@@ -39,7 +41,7 @@ function countDown() {
         alert("Game Over! Seu resultado final é: " + state.values.result);
     }
 
-    if(state.values.currentTime == 1) {
+    if(state.values.currentTime === 1) {
         playSound("game-over");
     }
 }
