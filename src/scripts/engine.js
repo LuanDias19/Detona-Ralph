@@ -15,7 +15,7 @@ const state = {
     gameVelocity: 1000,
     hitPosition: 0,
     result: 0,
-    currentTime: 5,
+    currentTime: 60,
     lives: 3,
   },
 
@@ -107,7 +107,7 @@ function restartGame() {
 
   // reseta valores
   state.values.result = 0;
-  state.values.currentTime = 5;
+  state.values.currentTime = 60;
   state.values.lives = 3;
 
   // atualiza interface
