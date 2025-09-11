@@ -1,0 +1,87 @@
+/* Importante deixar as cores como código hexadecimal*/
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-image: url("../images/wall.png");
+  height: 100vh;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 90px;
+  width: 100%;
+  background-color: #000000;
+  color: #ffffff;
+  border-bottom: #ffd700;
+}
+
+.panel {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.panel.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.square {
+  width: 150px;
+  height: 150px;
+  border: 1px solid #000000;
+  background-color: #37f0f0;
+}
+
+.enemy {
+  background-image: url("../images/ralph.png");
+  background-size: cover;
+}
+
+.menu-lives {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.second {
+  margin-top: 1rem;
+}
+
+.menu-time h2:nth-child(2),
+.menu-score h2:nth-child(2) {
+  margin-top: 1rem;
+}
+
+.menu-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 1rem;
+}
+
+.menu-buttons button {
+  background-color: #37f0f0;
+  color: rgb(0, 0, 0);
+  font-family: "Press Start 2P", cursive;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.menu-buttons button:hover {
+  background-color: #ff6347;
+}
+
+.menu-buttons button:disabled {
+  background-color: #555; /* cinza */
+  cursor: not-allowed;
+  opacity: 0.6;
+}
